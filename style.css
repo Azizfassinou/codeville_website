@@ -156,6 +156,7 @@ button {
 body {
     font-family: Arial, sans-serif;
     background-color: var(--color4);
+    color: white;
 }
 
 header {
